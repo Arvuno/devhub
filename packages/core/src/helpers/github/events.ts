@@ -1052,7 +1052,7 @@ export function getGitHubEventSubItems(
     ? getGitHubAvatarURLFromPayload(payload, actor.id)
     : undefined
 
-  const avatarUrl = botAvatarURL || actor.avatar_url
+  const avatarUrl = botAvatarURL || actor?.avatar_url
 
   return {
     actor,
