@@ -1,0 +1,22 @@
+## Summary
+
+**Problem:** In `getGitHubEventSubItems`, the line:
+```typescript
+const avatarUrl = botAvatarURL || actor.avatar_url
+```
+crashes when `actor` is defined but `actor.avatar_url` is `null` or `undefined`. GitHub's API doesn't always include `avatar_url` for all event types (some bot actors and certain event subtypes).
+
+**Fix:** Add optional chaining:
+```typescript
+const avatarUrl = botAvatarURL || actor?.avatar_url
+```
+
+**Testing:**
+- Code compiles cleanly (tsc check)
+- No existing tests cover this edge case
+
+**See also:** The existing comment above this code acknowledging GitHub API quirks with bot avatars — this fix is consistent with that pattern.
+
+---
+
+Closes #N/A (unreported, found during code review)

@@ -1,0 +1,21 @@
+## Summary
+
+Expanded `CONTRIBUTING.md` from ~48 lines to ~140 lines, adding:
+
+- **PR Workflow** — step-by-step guide for before starting, branch naming, keeping updated, pre-merge checklist
+- **Code Style** — TypeScript strict mode, React functional components, GitHub API nil-handling patterns, no console.log
+- **Package Structure** — overview of the monorepo packages and what each does
+- **Reporting Bugs** — template-like guidance for issue reports
+- **Getting Help** — how to get responses on PRs
+
+### Why
+
+The original CONTRIBUTING.md only covered local setup. Contributors had no guidance on branch strategy, PR checklists, code conventions, or where to find help. This expansion addresses the gaps identified during contribution workflow audit.
+
+### Testing
+
+Preview locally: `cat CONTRIBUTING.md` — rendered on GitHub as standard Markdown.
+
+---
+
+Closes #N/A (quality improvement, no linked issue)
