@@ -127,3 +127,5 @@ If you find a bug, open an issue with:
 ## Getting Help
 
 If you have questions while working on a PR, leave a comment on the PR — we typically respond within a few days.
+<!-- Thanks for contributing! -->
+
